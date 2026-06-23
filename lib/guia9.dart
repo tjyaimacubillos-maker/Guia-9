@@ -30,7 +30,7 @@ class CuentaBancaria {
       _saldo -= monto;
       print("Retiro exitoso. Nuevo saldo: \$$_saldo");
     } else {
-      print("Fondos insuficientes.");
+      print("Fondos insuficientes.  .");
     }
   }
 }
